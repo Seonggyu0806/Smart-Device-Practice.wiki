@@ -1,3 +1,5 @@
+###스마트 디바이스 실습 2주차
+
 ## 코드
 
 ```arduino
@@ -20,5 +22,6 @@ void loop() {
 에러 발생이 되어 해결하기 위해 
 CP210x USB to UART Bridge VCP Drivers 포트를 설치후 해결을 하였다.
 
+성공영상
 https://user-images.githubusercontent.com/100738632/224249067-d4b625dd-3eae-4c4f-8465-b228064dafc4.mp4
 
