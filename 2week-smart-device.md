@@ -1,6 +1,8 @@
 int LED_BUILTIN = 2; // 내부LED에 해당하는 핀번호
 
-//code
+## 코드
+
+```arduino
 
 void setup() {
 
