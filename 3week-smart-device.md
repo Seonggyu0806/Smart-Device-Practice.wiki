@@ -2,10 +2,10 @@
 
 
 
-## esp32 선연결 참고
+## esp32 구조 사진
 ![KakaoTalk_20230317_164253668](https://user-images.githubusercontent.com/100738632/227123341-b7bbe19a-aac2-496c-a839-8ea2a859a0d4.jpg)
 
-esp32선 연결 할 때 참고 할 수 있습니다.
+esp32 선 연결 할 때 참고 할 수 있습니다.
 
 ## 2. 코드 입력
 ![image](https://user-images.githubusercontent.com/100738632/225844404-64d455ff-ee21-4598-b340-2080c28db612.png)
@@ -17,7 +17,7 @@ esp32선 연결 할 때 참고 할 수 있습니다.
 
 ```arduino
 
-// LED를 연결할 핀 번호를 정의합니다. 이부분이 중요한 부분이다.
+// LED를 연결할 핀 번호를 정의합니다. 이 부분이 중요한 부분이다.
 const int ledPin = 22;
 
 void setup() {
