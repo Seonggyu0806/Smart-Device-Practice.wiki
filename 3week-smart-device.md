@@ -8,7 +8,7 @@
 esp32 선 연결 할 때 참고 할 수 있습니다.
 
 ## 2. 코드 입력
-![image](https://user-images.githubusercontent.com/100738632/225844404-64d455ff-ee21-4598-b340-2080c28db612.png)
+![image](https://user-images.githubusercontent.com/100738632/227430498-b052d205-b58f-427e-a045-f999835ac508.png)
 
 
 
