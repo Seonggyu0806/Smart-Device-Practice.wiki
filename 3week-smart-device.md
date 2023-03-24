@@ -2,7 +2,7 @@
 
 
 
-## esp32 구조 사진
+## esp32 핀맵 사진
 ![KakaoTalk_20230317_164253668](https://user-images.githubusercontent.com/100738632/227123341-b7bbe19a-aac2-496c-a839-8ea2a859a0d4.jpg)
 
 esp32 선 연결 할 때 참고 할 수 있습니다.
@@ -41,7 +41,7 @@ void loop() {
 ```
 
 
-## 성공영상
+## 실험영상
 
 
 https://user-images.githubusercontent.com/100738632/225844777-b56a0351-23f8-4881-8f44-b945f458490e.mp4
