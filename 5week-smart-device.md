@@ -6,7 +6,62 @@
 
 ESP32 선 연결 할 때 참고 할 수 있습니다.
 
-## 2.
+## 2.DHT11 출력
+
+2-1. esp32 LED  선연결
+
+![KakaoTalk_20230331_155146368](https://user-images.githubusercontent.com/100738632/229045285-7dcde8ec-9c05-4edd-82d7-e263d9f551e7.jpg)
+
+2-2. 라이브러리에서 DHT 설치
+![image](https://user-images.githubusercontent.com/100738632/229045556-88d6af1c-182f-4abd-ab56-a9d2086bdeef.png)
+
+2-3. 코드 입력
+![image](https://user-images.githubusercontent.com/100738632/229045680-122e6930-a34c-478b-84a5-541ce8485d9d.png)
+
+```arduino
+
+#include "DHT.h"
+#define DHTPIN 13
+#define DHTTYPE DHT11
+DHT dht(DHTPIN, DHTTYPE);
+
+void setup(){
+  Serial.begin(9600);
+  dht.begin();
+}
+
+void loop(){
+  Serial.print(F("Hum: "));
+  Serial.print(dht.readHumidity());
+  Serial.print(F(" % "));
+  Serial.print(F("Temp: "));
+  Serial.print(dht.readTemperature());
+  Serial.println(F(" *C "));
+  delay(2000);
+}
+
+```
+
+2-4 DHT 시리얼 모니터 및 시리얼 플로터 확인
+
+시리얼 모니터 
+![image](https://user-images.githubusercontent.com/100738632/229046017-9952df37-2e8c-4a25-8986-ad1c6a5d38d8.png)
+
+시리얼 플로터(아래와 같이 코드 변경)
+
+1)hum
+![image](https://user-images.githubusercontent.com/100738632/229047461-906b01ab-b1dd-45ea-be6e-0dc430ad694a.png)
+
+![image](https://user-images.githubusercontent.com/100738632/229047894-fc675ec1-9f01-4232-bd91-5389b3b7a357.png)
+
+2)tem
+
+![image](https://user-images.githubusercontent.com/100738632/229048393-1aa3d91f-f247-4e9b-adc9-58b98083507f.png)
+
+
+![image](https://user-images.githubusercontent.com/100738632/229048343-18262691-1282-4046-ad3c-8ff2422e0ffe.png)
+
+
 
 
 ## 3.LCD "Hello World" 출력
