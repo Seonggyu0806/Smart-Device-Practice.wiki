@@ -16,6 +16,9 @@ ESP32 선 연결 할 때 참고 할 수 있습니다.
 
 3-2 라이브러리 LiquidCrystal_i2c 설치
 
+![image](https://user-images.githubusercontent.com/100738632/229042295-15cd11e8-ab43-4632-9c2f-63349be12ca5.png)
+
+
 3-3. 코드 입력
 
 ![image](https://user-images.githubusercontent.com/100738632/229041308-c973e057-590d-475b-89a1-5386ee246aae.png)
