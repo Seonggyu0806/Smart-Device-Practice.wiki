@@ -112,7 +112,56 @@ void loop(){
 
 https://user-images.githubusercontent.com/100738632/229041540-98fcffd3-b987-4164-a63c-2190c85e282a.mp4
 
+### 4. LCD 온습도 출력
 
+![image](https://user-images.githubusercontent.com/100738632/229049805-761f8555-76f3-4610-bebc-d4c3342bcb03.png)
+![image](https://user-images.githubusercontent.com/100738632/229049860-8cf4bc22-3a13-4cf2-a0ec-5ca4cfd8783e.png)
+
+
+```arduino
+#include "DHT.h"
+#define DHTPIN 13
+#define DHTTYPE DHT11
+DHT dht(DHTPIN, DHTTYPE);
+
+#include <LiquidCrystal_I2C.h>
+#include <Wire.h>
+unsigned long delayTime;
+
+int lcdColumns = 16;
+int lcdRows = 2;
+LiquidCrystal_I2C lcd(0x27, lcdColumns, lcdRows);
+
+void setup() {
+  Serial.begin(9600);
+  lcd.init();
+  lcd.backlight();
+  dht.begin();
+}
+
+void loop() {
+  delay(1000);
+  printValues();
+}
+
+void printValues() {
+  lcd.setCursor(0,0);
+  lcd.print(F("Hum: "));
+  lcd.print(dht.readHumidity());
+  lcd.print(F(" % "));
+  lcd.setCursor(0, 1);
+  lcd.print(F("Temp: "));
+lcd.print(dht.readTemperature());
+lcd.print(F(" *C "));
+delay(2000);
+lcd.clear();
+}
+```
+
+실험 영상
+
+
+https://user-images.githubusercontent.com/100738632/229050089-27e102ec-a62c-4a68-ae60-c63eebacafb4.mp4
 
 
 
