@@ -19,11 +19,6 @@ ESP32 선 연결 할 때 참고 할 수 있습니다.
 ## 코드
 
 ```arduino
-/*********
-  Rui Santos
-  Complete project details at https://randomnerdtutorials.com  
-*********/
-
 #include <LiquidCrystal_I2C.h>
 
 // set the LCD number of columns and rows
