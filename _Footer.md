@@ -5,3 +5,5 @@
 3week smart device ESP32 외부LED(점멸)실습
 
 4week smart device ESP32 LED 2개 점멸 실습
+
+5week smart device ESP32 DHT11 과 LCD
