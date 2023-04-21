@@ -7,6 +7,7 @@
 https://github.com/Seonggyu0806/Smart-Device-Practice/wiki/4week-smart-device-ESP32-LED-2%EA%B0%9C-%EC%A0%90%EB%A9%B8-%EC%8B%A4%EC%8A%B5
 
 5week smart device ESP32 DHT11 과 LCD
+https://github.com/Seonggyu0806/Smart-Device-Practice/wiki/5week-smart-device-ESP32-DHT11-%EA%B3%BC-LCD
 
 6week smart device LCD 주소값 찾는 방법
 
