@@ -4,6 +4,7 @@
 ### [3week smart divice ESP32 외부 LED(점멸)실습](https://github.com/Seonggyu0806/Smart-Device-Practice/wiki/3week-smart-device-ESP32-%EC%99%B8%EB%B6%80LED(%EC%A0%90%EB%A9%B8)%EC%8B%A4%EC%8A%B5)
 
 4week smart device ESP32 LED 2개 점멸 실습
+https://github.com/Seonggyu0806/Smart-Device-Practice/wiki/4week-smart-device-ESP32-LED-2%EA%B0%9C-%EC%A0%90%EB%A9%B8-%EC%8B%A4%EC%8A%B5
 
 5week smart device ESP32 DHT11 과 LCD
 
