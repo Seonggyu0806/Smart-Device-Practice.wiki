@@ -1,7 +1,7 @@
 [2week smart device ESP32 내부 LED(점멸) 실습 ](https://github.com/Seonggyu0806/Smart-Device-Practice/wiki/2week-smart-device-ESP32-%EB%82%B4%EB%B6%80-LED(%EC%A0%90%EB%A9%B8)-%EC%8B%A4%EC%8A%B5)
 
 
-3week smart device ESP32 외부LED(점멸)실습  
+[3week smart device ESP32 외부LED(점멸)실습]  (https://github.com/Seonggyu0806/Smart-Device-Practice/wiki/3week-smart-device-ESP32-%EC%99%B8%EB%B6%80LED(%EC%A0%90%EB%A9%B8)%EC%8B%A4%EC%8A%B5)
 
 4week smart device ESP32 LED 2개 점멸 실습
 
