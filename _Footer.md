@@ -7,3 +7,5 @@
 4week smart device ESP32 LED 2개 점멸 실습
 
 5week smart device ESP32 DHT11 과 LCD
+
+6week smart device LCD 주소값 찾는 방법
