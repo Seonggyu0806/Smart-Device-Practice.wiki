@@ -86,6 +86,7 @@ adminAuth: {
 
 },
 
+```
 ### Node-RED 실행
 
 명령어``` node-red ```
