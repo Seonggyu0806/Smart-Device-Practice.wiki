@@ -180,3 +180,8 @@ void loop(){
 3-3. Hello, World 출력영상
 
 https://user-images.githubusercontent.com/100738632/230551812-1bbaadf9-f866-4a00-a7c3-1c9815af9879.mp4
+
+
+### 이번 실습을 통해 알게 된 점
+
+°LCD에 주소 값이 여러가지 종류가 있으며 주소 값을 알아야 LCD를 사용할 수 있어 주소 값을 찾는 법을 배웠다.
