@@ -23,7 +23,7 @@ https://www.arduino.cc/en/software
 ## 6.포트 연결 
 
 ![image](https://user-images.githubusercontent.com/100738632/224299784-24c64bd5-5406-4859-8c6c-686b94996a16.png)
-여기서 포트연결을 추가할려면 CP210x USB to UART Bridge VCP Drivers 포트를 설치후 해결을 하였다.
+### 여기서 포트연결을 추가할려면 CP210x USB to UART Bridge VCP Drivers 포트를 설치후 해결을 하였다.
 설치하지 않을 시 내부 LED 점멸을 업로드 시 에러가 발생함
 
 ## 7. 코드 입력
