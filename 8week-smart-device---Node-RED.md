@@ -138,5 +138,10 @@ inject를 수정해 Helloworld 출력 하기
 대쉬보드를 사용할 수 있다.
 ![image](https://user-images.githubusercontent.com/100738632/233634163-0c14b271-ac99-47ba-b499-8da3a8f1c876.png)
 
+## 실습을 사용하면서 후기
+Node-RED에 장점처럼 이해하기 쉬운 흐름기반 프로그래밍 도구 이며 다양한 대쉬보드를 제공 받을 수 있다. 
+스크래치처럼 끌어서 사용하는 이벤트 기반 및 Non-blocking 모델을 지원하여 정말 사용하기 편했던 것 같았다. 
+Node-RED에서 서버 구축 후  사용하면 정말 편리 할 것 같다고 생각이 들었다.
+
 
 
