@@ -39,5 +39,90 @@ https://nodejs.org/ko
 
 ### Node-RED 설치
 
-명령어 ``` arduino npm install -g --unsafe-perm node-red ```
+명령어 ``` npm install -g --unsafe-perm node-red ```
 
+### windows용 파이썬, 비주얼스튜디오관련 의존성 처리
+
+명령어 ``` npm install --global --production windows-build-tools ```
+
+### 웹에디터의 관리자 비밀번호 설정
+
+명령어 ``` npm install -g node-red-admin ```
+
+### Node-RED 실행 
+![image](https://user-images.githubusercontent.com/100738632/233630136-af7a3a3b-9197-4778-ad13-0b5cbff999a0.png)
+
+실행하여 파일을 만들기 위함임
+
+
+### 비밀번호등록-해시값 복사
+
+![image](https://user-images.githubusercontent.com/100738632/233630413-a9356094-8e57-4bd9-991d-4377b0d9ac2c.png)
+
+settings.js 파일에 들어가 
+
+![image](https://user-images.githubusercontent.com/100738632/233630557-06338121-5ec0-4d84-b75b-5931a6519b32.png)
+
+이부분의 주석처리를 풀어주고 자신이 하고 싶은 비밀번호를 설정한다.
+
+
+https://www.devglan.com/online-tools/bcrypt-hash-generator 이 사이트로 이동후 원하는 비밀번호 입력후 
+hash 값을 받아온다. 받은 해쉬값은  password:에 집어넣으면 된다.
+
+```
+adminAuth: {
+
+   type: "credentials",
+
+   users: [{
+
+       username: "admin",
+
+       password: "해쉬값 대입",
+
+       permissions: "*"
+
+   }]
+
+},
+
+### Node-RED 실행
+
+명령어``` node-red ```
+
+![image](https://user-images.githubusercontent.com/100738632/233631070-66c7f7cc-a513-4cc9-8086-2ff6f6f05a0b.png)
+
+브라우저에 http://127.0.0.1:1880/ 입력하면
+
+![image](https://user-images.githubusercontent.com/100738632/233631265-47328c3b-a324-489d-a027-7789aefe5da6.png)
+
+이제 사용자명: admin 비밀번호: 자신이 입력했던 비밀번호를 입력하면 된다.
+
+![image](https://user-images.githubusercontent.com/100738632/233631928-c79b78eb-a9eb-4cdd-b44a-11edafe99fc4.png)
+Node - RED를 입성했다.
+
+### 간단한 실습
+
+coomon 창에서 inject와 debug를 플로우 1에 놓는
+![image](https://user-images.githubusercontent.com/100738632/233632316-bed82cc6-c828-4cc1-b6c1-0e553cea6b01.png)
+
+![image](https://user-images.githubusercontent.com/100738632/233632443-244b5e23-353d-432c-ab88-9efefaa03f2b.png)
+
+그 후 두개를 연결하면 하고 배포하기를 누른다 
+![image](https://user-images.githubusercontent.com/100738632/233632553-94a880f6-2f4e-425c-9e86-b5d0a81051d7.png)
+
+![스크린샷 2023-04-21 211355](https://user-images.githubusercontent.com/100738632/233632770-b1cb0794-79b7-4e1f-8129-1564d8f4c979.png)
+그림에 표시된 부분을 누르게 되면 
+
+![image](https://user-images.githubusercontent.com/100738632/233632866-7d563520-1b06-4aed-a3b8-57cce9d91f8e.png)
+디버그 창에 디버깅이 된 것을 확인할 수 있다.
+
+inject를 수정해 Helloworld 출력 하기
+
+![image](https://user-images.githubusercontent.com/100738632/233633023-214f118a-5fa9-4cd0-aa03-1a6e98242f1a.png)
+![image](https://user-images.githubusercontent.com/100738632/233633120-6825efc4-4429-4bb4-8eec-75dde33173d4.png)
+ 
+출력이 되는 것을 확인 할 수 있다.
+![image](https://user-images.githubusercontent.com/100738632/233633215-ea23c179-01f5-4435-b60b-1d129267da5e.png)
+
+![image](https://user-images.githubusercontent.com/100738632/233633255-6e3c9bcf-a1c8-4faf-8b62-8d3e167d577a.png)
