@@ -1,0 +1,1 @@
+https://github.com/Seonggyu0806/Smart-Device-Practice/wiki/2week-smart-device-ESP32-%EB%82%B4%EB%B6%80-LED(%EC%A0%90%EB%A9%B8)-%EC%8B%A4%EC%8A%B5
