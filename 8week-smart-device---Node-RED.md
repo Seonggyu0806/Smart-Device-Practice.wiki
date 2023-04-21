@@ -110,12 +110,15 @@ coomon 창에서 inject와 debug를 플로우 1에 놓는
 ![image](https://user-images.githubusercontent.com/100738632/233632443-244b5e23-353d-432c-ab88-9efefaa03f2b.png)
 
 그 후 두개를 연결하면 하고 배포하기를 누른다 
+
 ![image](https://user-images.githubusercontent.com/100738632/233632553-94a880f6-2f4e-425c-9e86-b5d0a81051d7.png)
 
 ![스크린샷 2023-04-21 211355](https://user-images.githubusercontent.com/100738632/233632770-b1cb0794-79b7-4e1f-8129-1564d8f4c979.png)
+
 그림에 표시된 부분을 누르게 되면 
 
 ![image](https://user-images.githubusercontent.com/100738632/233632866-7d563520-1b06-4aed-a3b8-57cce9d91f8e.png)
+
 디버그 창에 디버깅이 된 것을 확인할 수 있다.
 
 inject를 수정해 Helloworld 출력 하기
@@ -127,3 +130,13 @@ inject를 수정해 Helloworld 출력 하기
 ![image](https://user-images.githubusercontent.com/100738632/233633215-ea23c179-01f5-4435-b60b-1d129267da5e.png)
 
 ![image](https://user-images.githubusercontent.com/100738632/233633255-6e3c9bcf-a1c8-4faf-8b62-8d3e167d577a.png)
+
+여기서 팔렛트 관 에서 
+![image](https://user-images.githubusercontent.com/100738632/233634029-ecbd1984-5c18-4451-b1ca-16d43e72fa09.png)
+를 설치하면
+
+대쉬보드를 사용할 수 있다.
+![image](https://user-images.githubusercontent.com/100738632/233634163-0c14b271-ac99-47ba-b499-8da3a8f1c876.png)
+
+
+
