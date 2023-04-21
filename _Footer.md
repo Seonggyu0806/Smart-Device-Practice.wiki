@@ -11,4 +11,6 @@ https://github.com/Seonggyu0806/Smart-Device-Practice/wiki/5week-smart-device-ES
 
 6week smart device LCD 주소값 찾는 방법
 
+https://github.com/Seonggyu0806/Smart-Device-Practice/wiki/6week-smart-device-LCD-%EC%A3%BC%EC%86%8C%EA%B0%92-%EC%B0%BE%EB%8A%94-%EB%B0%A9%EB%B2%95
+
 8week smart device Node RED
