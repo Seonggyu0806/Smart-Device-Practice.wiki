@@ -71,3 +71,7 @@ void loop() {
 ## 성공영상
 https://user-images.githubusercontent.com/100738632/224249067-d4b625dd-3eae-4c4f-8465-b228064dafc4.mp4
 
+### 수업을 통해 배운내용
+
+º임베디드 시스템에 대해 전반적인 개념들을 알게 되었다.
+°ESP32에 내부 LED구조가 어떤 구조로 이루어진지 알게되었다.
