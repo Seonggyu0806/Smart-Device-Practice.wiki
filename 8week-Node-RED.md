@@ -131,7 +131,7 @@ inject를 수정해 Helloworld 출력 하기
 
 ![image](https://user-images.githubusercontent.com/100738632/233633255-6e3c9bcf-a1c8-4faf-8b62-8d3e167d577a.png)
 
-여기서 팔렛트 관 에서 
+여기서 팔렛트 관리 에서 
 ![image](https://user-images.githubusercontent.com/100738632/233634029-ecbd1984-5c18-4451-b1ca-16d43e72fa09.png)
 를 설치하면
 
