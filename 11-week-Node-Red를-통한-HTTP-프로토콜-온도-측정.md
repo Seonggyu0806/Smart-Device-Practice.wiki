@@ -9,17 +9,24 @@ Node Red에서 http  노드를 사용하는 방법
 ## Node Red HTTP 실습 
 
 ![image](https://github.com/Seonggyu0806/Smart-Device-Practice/assets/100738632/0d7afe05-a553-429a-abac-0ba7ba8b90b5)
+
 기본 세팅은 이렇게 한다.
+
 ![image](https://github.com/Seonggyu0806/Smart-Device-Practice/assets/100738632/a7355737-aeda-4289-8503-082f0449a92e)
+
 처음에 http 노드를 플로우에 삽입한 후
 
 ![image](https://github.com/Seonggyu0806/Smart-Device-Practice/assets/100738632/60e59a8f-bc91-406d-9c3d-49b70538d698)
 URL을 지정한다.
 
 ![image](https://github.com/Seonggyu0806/Smart-Device-Practice/assets/100738632/9ee7d6da-0f40-400f-b0ef-ab8df53c23a9)
+
 function 노드를 플로우에 삽입 후 
+
 ![image](https://github.com/Seonggyu0806/Smart-Device-Practice/assets/100738632/daf9ea9f-67bc-4a42-8165-b6f1d4c0e931)
+
 이름과 코드를 입력한다.
+
 ### 코드
 ```
  
