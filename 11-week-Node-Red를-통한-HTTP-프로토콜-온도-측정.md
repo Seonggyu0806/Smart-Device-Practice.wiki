@@ -1,7 +1,9 @@
 ## Node Red HTTP 노드 사용 방법
 
 Node Red에서 http  노드를 사용하는 방법
+
 ![image](https://github.com/Seonggyu0806/Smart-Device-Practice/assets/100738632/7b62b798-29f1-4ae7-958f-2dcc5f5c0f88)
+
 기본적으로 노드레드 설치시 주어지는 http 노드는 3개가 있습니다.
 
 ## Node Red HTTP 실습 
