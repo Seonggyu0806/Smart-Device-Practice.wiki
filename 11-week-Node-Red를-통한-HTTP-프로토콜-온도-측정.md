@@ -28,7 +28,7 @@ function 노드를 플로우에 삽입 후
 
 이름과 코드를 입력한다.
 
-### 코드
+## 코드
 ```
  
 msg.payload = msg.payload.temperature;
@@ -56,7 +56,22 @@ dashboard에서 그룹을 지정한후
 
 ![KakaoTalk_20230512_160843986](https://github.com/Seonggyu0806/Smart-Device-Practice/assets/100738632/d27e0240-7d28-4eca-952c-e2de20b022ee)
 
-
+대쉬보드를 이용한 온도 측정방법
 
 ![KakaoTalk_20230512_160906287](https://github.com/Seonggyu0806/Smart-Device-Practice/assets/100738632/591f4e45-8ae4-4e3d-a5b0-c289ea28bc7e)
+
+디버그 메세지를 이용하여 온도 측정방법이다.
+
+
+http://127.0.0.1:1880/test?temperature=30
+
+마지막으로 URL을 이용해서 http://127.0.0.1:1880/자신이 지정한 URL?자신이 지정한 이름 = 온도 
+
+측정할 수 있다.
+
+## 후기
+
+### 강의를 들으면서 느낀점 
+• Node-Red는 사용자가 많이 사용하고 편리한 것 같다고 생각이 든다.
+• Node Red를 통해서 HTTP인 프로토콜에 대한 정보를 정의할 수 있게 되어서 도움이 된 것 같다.
 
