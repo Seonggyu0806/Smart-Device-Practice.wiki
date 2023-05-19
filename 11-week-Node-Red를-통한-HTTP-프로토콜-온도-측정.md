@@ -17,6 +17,7 @@ Node Red에서 http  노드를 사용하는 방법
 처음에 http 노드를 플로우에 삽입한 후
 
 ![image](https://github.com/Seonggyu0806/Smart-Device-Practice/assets/100738632/60e59a8f-bc91-406d-9c3d-49b70538d698)
+
 URL을 지정한다.
 
 ![image](https://github.com/Seonggyu0806/Smart-Device-Practice/assets/100738632/9ee7d6da-0f40-400f-b0ef-ab8df53c23a9)
@@ -42,15 +43,20 @@ text 노드를 플로우에 삽입 후
 ![image](https://github.com/Seonggyu0806/Smart-Device-Practice/assets/100738632/95554b2e-1623-48d5-865d-541b4e013b95)
 
 dashboard에서 그룹을 지정한후 
+
 ![image](https://github.com/Seonggyu0806/Smart-Device-Practice/assets/100738632/3118846e-a89c-42e0-939b-02411b8c203b)
+
 설정을 해준다.
 
 ![image](https://github.com/Seonggyu0806/Smart-Device-Practice/assets/100738632/8c143fb6-cc9a-4d1a-b174-be0ef60df24b)
+
 마지막으로 debug 노드를 사용후 모든 노드를 위 사진과 맞게 연결 후 배포를 해주면 온도를 측정해주는 Node Red 실습이 완료 된다.
  
 ## 실습 결과
 
 ![KakaoTalk_20230512_160843986](https://github.com/Seonggyu0806/Smart-Device-Practice/assets/100738632/d27e0240-7d28-4eca-952c-e2de20b022ee)
+
+
 
 ![KakaoTalk_20230512_160906287](https://github.com/Seonggyu0806/Smart-Device-Practice/assets/100738632/591f4e45-8ae4-4e3d-a5b0-c289ea28bc7e)
 
