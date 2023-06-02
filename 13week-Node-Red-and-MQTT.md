@@ -73,4 +73,6 @@ delay(5000);
 
 ![KakaoTalk_20230602_144319245](https://github.com/Seonggyu0806/Smart-Device-Practice/assets/100738632/73d4236d-8468-4539-9619-12134ad73d4b)
 
-실습 후기
+## 실습 후기
+
+ESP32에서 "온습도" 라는 데이터를 보내서 MQTT와 Node-RED를 이용하여 받은 데이터를 시각화 하여 정보 전달력이 올라가서 편리하게 사용할 수 있을 것 같다.
