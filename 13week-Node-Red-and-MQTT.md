@@ -54,7 +54,8 @@ delay(5000);
 
 ## Node-Red
 
-### ## 플로우와 그룹 세팅을 한 상태
+
+플로우와 그룹 세팅을 한 상태
 
 ![KakaoTalk_20230602_144341852](https://github.com/Seonggyu0806/Smart-Device-Practice/assets/100738632/c29e47cb-97aa-4c88-a3a6-61c9cb335953)
 
@@ -71,3 +72,5 @@ delay(5000);
 ## 실습 결과
 
 ![KakaoTalk_20230602_144319245](https://github.com/Seonggyu0806/Smart-Device-Practice/assets/100738632/73d4236d-8468-4539-9619-12134ad73d4b)
+
+실습 후기
