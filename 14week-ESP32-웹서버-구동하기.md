@@ -410,9 +410,12 @@ void loop(){
 ![KakaoTalk_20230610_210320504](https://github.com/Seonggyu0806/Smart-Device-Practice/assets/100738632/bf073dfd-3ab4-4921-b9db-605af58fff12)
 
 
-### 실습을 통해 느낀점
+### 실습을 통해 알게 된 점
 
- 
+ * 웹 서버의 정확한 정의를 알게 되었다.
+ * 데이터 처리 모델의 방식인 동기 방식과 비동기 방식에  장단점과 차이점을 알았다.
+ * ESP32에서 작동 WIFI 모드로는 STATION모드와 APMODE모드의 차이점을 알게 되었다.
+
 
 
 
