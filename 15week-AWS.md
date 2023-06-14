@@ -171,6 +171,11 @@ delay(1000);
 }
 
 ```
+## 실습 결과 
+
+![image](https://github.com/Seonggyu0806/Smart-Device-Practice/assets/100738632/ef5bd93d-39b3-4eb1-b219-7312446938a2)
+
+
 
 ## 실습 통해 배운점
 
