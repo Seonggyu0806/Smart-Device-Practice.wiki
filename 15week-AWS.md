@@ -38,142 +38,186 @@ Amazon Web Services(AWS)는 전 세계적으로 분포한 데이터 센터에서
 
 ## 실습 
 
+### 실습 과정
+
+**AWS**
+
+1.  AWS 회원가입 ->IOT CORE 접속
+
+2. 사물생성
+
+2-1) 단일 사물 생성
+
+2-2) 사물 이름 지정
+
+2-3) 인증서 및 키 다운로드
+
+3. 생성된 사물에서 arn 복사
+
+4. 정책 생성 
+
+_정책생성 _
+iot:Connect -> client/사물이름
+
+iot:Publish -> topic/토픽이름/pub
+
+iot:Receive -> topic/토픽이름/sub
+
+iot:Subscribe -> topicfilter/토픽이름/sub
+
+5. 정책에 연결
+
+5-1) 사물 ESP32 선택 후 하단에 인증서 클릭
+
+5-2) 인증서 작업에서 정책 연결 클릭
+
+5-3) 생성한 ESP32 연결
+
+
+**ESP32 코드 업로드**
+
+
+1. ArduinoJson 과 lwmqtt 라이브러리 설치
+
+![image](https://github.com/Seonggyu0806/Smart-Device-Practice/assets/100738632/e86d5a7a-1b72-4957-89b0-29e296936bd6)
+
+
+![image](https://github.com/Seonggyu0806/Smart-Device-Practice/assets/100738632/3a0fdbf6-b6c0-450b-b8c2-c95a4777e172)
+
+
 ## 코드
 
-```arduino
+``` arduino
 
-#include "secrets.h" 
-
+#include "secrets.h"
 #include <WiFiClientSecure.h>
-
 #include <MQTTClient.h>
-
 #include <ArduinoJson.h>
-
 #include "WiFi.h"
 
 // The MQTT topics that this device should publish/subscribe
-
 #define AWS_IOT_PUBLISH_TOPIC   "esp32/pub"
-
 #define AWS_IOT_SUBSCRIBE_TOPIC "esp32/sub"
 
 WiFiClientSecure net = WiFiClientSecure();
-
 MQTTClient client = MQTTClient(256);
 
 void connectAWS()
-
 {
+  WiFi.mode(WIFI_STA);
+  WiFi.begin(WIFI_SSID, WIFI_PASSWORD);
 
-WiFi.mode(WIFI_STA);
+  Serial.println("Connecting to Wi-Fi");
 
-WiFi.begin(WIFI_SSID, WIFI_PASSWORD);
+  while (WiFi.status() != WL_CONNECTED){
+    delay(500);
+    Serial.print(".");
+  }
 
-Serial.println("Connecting to Wi-Fi");
+  // Configure WiFiClientSecure to use the AWS IoT device credentials
+  net.setCACert(AWS_CERT_CA);
+  net.setCertificate(AWS_CERT_CRT);
+  net.setPrivateKey(AWS_CERT_PRIVATE);
 
-while (WiFi.status() != WL_CONNECTED){
+  // Connect to the MQTT broker on the AWS endpoint we defined earlier
+  client.begin(AWS_IOT_ENDPOINT, 8883, net);
 
-delay(500);
+  // Create a message handler
+  client.onMessage(messageHandler);
 
-Serial.print(".");
+  Serial.print("Connecting to AWS IOT");
 
-}
+  while (!client.connect(THINGNAME)) {
+    Serial.print(".");
+    delay(100);
+  }
 
-// Configure WiFiClientSecure to use the AWS IoT device credentials
+  if(!client.connected()){
+    Serial.println("AWS IoT Timeout!");
+    return;
+  }
 
-net.setCACert(AWS_CERT_CA);
+  // Subscribe to a topic
+  client.subscribe(AWS_IOT_SUBSCRIBE_TOPIC);
 
-net.setCertificate(AWS_CERT_CRT);
-
-net.setPrivateKey(AWS_CERT_PRIVATE);
-
-// Connect to the MQTT broker on the AWS endpoint we defined earlier
-
-client.begin(AWS_IOT_ENDPOINT, 8883, net);
-
-// Create a message handler
-
-client.onMessage(messageHandler);
-
-Serial.print("Connecting to AWS IOT");
-
-while (!client.connect(THINGNAME)) {
-
-Serial.print(".");
-
-delay(100);
-
-}
-
-if(!client.connected()){
-
-Serial.println("AWS IoT Timeout!");
-
-return;
-
-}
-
-// Subscribe to a topic
-
-client.subscribe(AWS_IOT_SUBSCRIBE_TOPIC);
-
-Serial.println("AWS IoT Connected!");
-
+  Serial.println("AWS IoT Connected!");
 }
 
 void publishMessage()
-
 {
+  StaticJsonDocument<200> doc;
+  doc["time"] = millis();
+  doc["sensor_a0"] = analogRead(0);
+  char jsonBuffer[512];
+  serializeJson(doc, jsonBuffer); // print to client
 
-StaticJsonDocument<200> doc;
-
-doc["time"] = millis();
-
-doc["sensor_a0"] = analogRead(0);
-
-char jsonBuffer[512];
-
-serializeJson(doc, jsonBuffer); // print to client
-
-client.publish(AWS_IOT_PUBLISH_TOPIC, jsonBuffer);
-
+  client.publish(AWS_IOT_PUBLISH_TOPIC, jsonBuffer);
 }
 
 void messageHandler(String &topic, String &payload) {
-
-Serial.println("incoming: " + topic + " - " + payload);
+  Serial.println("incoming: " + topic + " - " + payload);
 
 //  StaticJsonDocument<200> doc;
-
 //  deserializeJson(doc, payload);
-
 //  const char* message = doc["message"];
-
 }
 
 void setup() {
-
-Serial.begin(9600);
-
-connectAWS();
-
+  Serial.begin(9600);
+  connectAWS();
 }
 
 void loop() {
-
-publishMessage();
-
-client.loop();
-
-delay(1000);
-
+  publishMessage();
+  client.loop();
+  delay(1000);
 }
 
 ```
+
+**secret.h 코드**
+
+## 코드
+
+``` arduino
+
+#include <pgmspace.h>
+
+#define SECRET
+#define THINGNAME ""
+
+const char WIFI_SSID[] = "yourwifi";
+const char WIFI_PASSWORD[] = "your password";
+const char AWS_IOT_ENDPOINT[] = "xxxxx.amazonaws.com";  //amazon endpoint
+
+// Amazon Root CA 1
+static const char AWS_CERT_CA[] PROGMEM = R"EOF(
+-----BEGIN CERTIFICATE-----
+-----END CERTIFICATE-----
+)EOF";
+
+// Device Certificate
+static const char AWS_CERT_CRT[] PROGMEM = R"KEY(
+-----BEGIN CERTIFICATE-----
+-----END CERTIFICATE-----
+)KEY";
+
+// Device Private Key
+static const char AWS_CERT_PRIVATE[] PROGMEM = R"KEY(
+-----BEGIN RSA PRIVATE KEY-----
+-----END RSA PRIVATE KEY-----
+)KEY";
+
+```
+
+KEY 입력후 -> endPoint 확인 후 입력
+
 ## 실습 결과 
 
-![image](https://github.com/Seonggyu0806/Smart-Device-Practice/assets/100738632/ef5bd93d-39b3-4eb1-b219-7312446938a2)
+![image](https://github.com/Seonggyu0806/Smart-Device-Practice/assets/100738632/07edf016-e3de-4534-bb29-860411ef52d5)
+
+연결에 성공 한 것을 볼 수 있다.
+
 
 
 
@@ -184,3 +228,8 @@ delay(1000);
 * 클라우드 컴퓨팅의 주요 기술에는 크게 가상화와 분산처리에 대해 알게되었다.
 
 * 클라우드 컴퓨팅 구현 방식 등이 무엇이 있는지 알게되었다. 
+
+
+## 느낀점 
+
+AWS라는 클라우드 컴퓨팅은 정말로 대단한 것 같다.
